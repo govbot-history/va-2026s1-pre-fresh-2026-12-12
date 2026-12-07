@@ -83,6 +83,14 @@
       "organization_id": null
     },
     {
+      "name": "Christie New Craig",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Christie New Craig\"}",
+      "organization_id": null
+    },
+    {
       "name": "R. Creigh Deeds",
       "classification": "cosponsor",
       "entity_type": "person",

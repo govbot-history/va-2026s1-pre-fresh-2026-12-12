@@ -423,14 +423,6 @@
       "organization_id": null
     },
     {
-      "name": "Barry D. Knight",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Barry D. Knight\"}",
-      "organization_id": null
-    },
-    {
       "name": "Paul E. Krizek",
       "classification": "cosponsor",
       "entity_type": "person",
@@ -556,14 +548,6 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"James W. Morefield\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Candi Mundon King",
-      "classification": "cosponsor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Candi Mundon King\"}",
       "organization_id": null
     },
     {
